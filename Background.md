@@ -1,0 +1,3 @@
+This code was developed for a Senior Project in Music Technology (MUMT 502) at McGill University completed by Austin Dunn. The idea behind the project came from a suggestion by project supervisor Prof. Ichiro Fujinaga. The goal of the project is to train a TensorFlow model to analyze an audio clip of a pre-determined set of people talking and to provide statistics on how long each person spoke. My focus was on the debates that took place in 2016 between presidential candidates Hillary Clinton and Donald Trump. Below, I'll comment on my experience developing and training the model, as well as applying it on a longer audio file.
+
+## 
