@@ -1,15 +1,11 @@
 ### Background
 
-[The data](https://github.com/austindunn/mumt-502/wiki/Background#the-data)
-
-[Training the net](https://github.com/austindunn/mumt-502/wiki/Background#training-the-net)
-
-[Analyzing audio](https://github.com/austindunn/mumt-502/wiki/Background#analyzing-audio)
+* [The data](https://github.com/austindunn/mumt-502/wiki/Background#the-data)
+* [Training the net](https://github.com/austindunn/mumt-502/wiki/Background#training-the-net)
+* [Analyzing audio](https://github.com/austindunn/mumt-502/wiki/Background#analyzing-audio)
 
 ### Usage tutorial
 
-[Creating data](https://github.com/austindunn/mumt-502/wiki/Usage-Tutorial#creating-data)
-
-[Training your neural network](https://github.com/austindunn/mumt-502/wiki/Usage-Tutorial#training-your-neural-network)
-
-[Analyzing audio files sequentially](https://github.com/austindunn/mumt-502/wiki/Usage-Tutorial#analyzing-audio-files-sequentially)
+* [Creating data](https://github.com/austindunn/mumt-502/wiki/Usage-Tutorial#creating-data)
+* [Training your neural network](https://github.com/austindunn/mumt-502/wiki/Usage-Tutorial#training-your-neural-network)
+* [Analyzing audio files sequentially](https://github.com/austindunn/mumt-502/wiki/Usage-Tutorial#analyzing-audio-files-sequentially)
