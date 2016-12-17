@@ -37,6 +37,8 @@ The next step is to set up your model and train it. This step will be fairly sim
 * _test samples_: the number of samples per class per test loop to be examined by the net, once its finished training
 * _save path_: an optional parameter that specifies a file to which you would like to save your trained TensorFlow session to. This function will also create a config file to be used by the classification program.
 
+If you would like to test a (trained and saved) model on a specific set of test data, you can run the restoring/restore_test.py script, specifying the location of your model, the location of your test data, and the number of times you would like the model to make a prediction on a random piece of test data from each class. Each class will be tested sequentially, and when the program finishes, it will print a confusion dictionary providing more detail on how the model predicted each class.
+
 ### Analyzing audio files sequentially
 
 To do this step, you must have saved your trained model so that it can be restored. Then, you'll call the `sequential-reading/classifier.py` script with the following parameters:
