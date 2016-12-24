@@ -34,6 +34,6 @@ This project works well for the specific case I used it for, but there are a num
 * *Speed*: The training phase, somewhat surprisingly, is the fastest part of the project. The creation and organization of spectrograms, as well as the analysis of longer audio clips, take considerably longer (an hour to a day, depending on the amount of data being processed). This is in large part because of the process of creating and saving spectrogram images, which is done in each of these programs for each analyzed frame.
 * *Using audio data from sources other than the target for training*: In most of my tests, I used a portion of the audio that I would eventually be analyzing (the first 2016 presidential debate) to train the model in the first place. When using other audio (for instance from other interviews with the candidates) to train the model, I found that accuracy took a dive when testing the model on spectrograms created from the debate. Hillary was predicted with typical strong accuracy, but the men (Trump and the moderator, Lester Holt) were predicted poorly. This could be a problem, for instance, in the case that you want to analyze a live stream of audio data. Some possible ways around this issue could be to compile audio data and spectrograms from a variety of sources, or to use a data augmentation approach as done in the paper _Exploring Data Augmentation For Improved Singing Voice Detection With Neural Networks_ by Jan Schlüter and Thomas Grill.
 * *Other statistics*: There is always more information that can be gathered from audio clips. Some other interesting statistics could be...
- * ...how many interruptions were there? Who interrupted whom?
- * ...how often was there crowd noise? Who received the most crowd noise?
- * ...who spoke faster or louder?
+ * How many interruptions were there? Who interrupted whom?
+ * How often was there crowd noise? Who received the most crowd noise?
+ * Who spoke faster or louder?
