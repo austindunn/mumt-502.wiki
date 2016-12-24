@@ -6,7 +6,7 @@ The process can be broken into three steps:
 2. Train a new TensorFlow model.
 3. Analyze a longer audio file.
 
-Before beginning (or at least before step 2), you must have the TensorFlow library installed. Instructions on how to do that can be found here: https://www.tensorflow.org/get_started/os_setup. Now, let's begin.
+Before beginning (or at least before step 2), you must have the TensorFlow library installed. Instructions on how to do that can be found here: https://www.tensorflow.org/get_started/os_setup. Basic usage instructions for each of the programs in this repository can also be found at the top of each script. Now, let's begin.
 
 ### Creating data
 
@@ -17,7 +17,7 @@ Create a directory to house all your sound data. In this directory, create immed
 Now, you can run the `create_spectrograms/create_spectrograms.py` script on this data. To do this, you must specify the following:
 
 * _source_ directory containing all your classes and sound data
-* _destination_ directory to house spectrogram data (this must be empty)
+* _destination_ directory to house spectrogram data (this directory should be empty)
 * _frame size_ indicating the length of each frame to make a spectrogram of (this will also be used as the hop size)
 * _height/width_ that each spectrogram should be (this is one number, the image will be square)
 * _threshold_ (number) representing the minimum average sample value of a frame to allow it to pass as valid data and made a spectrogram of
@@ -37,7 +37,7 @@ The next step is to set up your model and train it. This step will be fairly sim
 * _test samples_: the number of samples per class per test loop to be examined by the net, once its finished training
 * _save path_: an optional parameter that specifies a file to which you would like to save your trained TensorFlow session to. This function will also create a config file to be used by the classification program.
 
-If you would like to test a (trained and saved) model on a specific set of test data, you can run the restoring/restore_test.py script, specifying the location of your model, the location of your test data, and the number of times you would like the model to make a prediction on a random piece of test data from each class. Each class will be tested sequentially, and when the program finishes, it will print a confusion dictionary providing more detail on how the model predicted each class.
+If you would like to test a (trained and saved) model on a specific set of test data, you can run the restoring/test_model.py script, specifying the location of your model, the location of your test data, and the number of times you would like the model to make a prediction on a random piece of test data from each class. Each class will be tested sequentially, and when the program finishes, it will print a confusion dictionary providing more detail on how the model predicted each class.
 
 ### Analyzing audio files sequentially
 
