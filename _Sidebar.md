@@ -3,6 +3,7 @@
 * [The data](https://github.com/austindunn/mumt-502/wiki/Background#the-data)
 * [Training the net](https://github.com/austindunn/mumt-502/wiki/Background#training-the-net)
 * [Analyzing audio](https://github.com/austindunn/mumt-502/wiki/Background#analyzing-audio)
+* [Looking forward](https://github.com/austindunn/mumt-502/wiki/Background#looking-forward)
 
 ### [Usage tutorial](https://github.com/austindunn/mumt-502/wiki/Usage-Tutorial)
 
